@@ -75,7 +75,7 @@ Grouped by how each app connects to the hub. Package IDs are shown where the pro
 
 ### <img src="assets/logos/file-manager-logo.png" alt="File-Manager" width="64" valign="middle"> File-Manager
 
-- **Repo:** [Victorious93/File-Manager](https://github.com/Victorious93/File-Manager)
+- **Repo:** [Victorious93/VictorFiles](https://github.com/Victorious93/VictorFiles)
 - **Package id:** `ai.victorious.filemanager` (debug: `ai.victorious.filemanager.debug`) *(rename in progress — repo still uses `ai.victorious.victorfiles`)*
 - **Purpose:** Dual-pane power-user file manager aiming to beat MT Manager VIP.
 
