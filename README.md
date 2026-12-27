@@ -14,7 +14,7 @@
 The Victorious fleet of Android tools, on-device AI agents, and Linux installers. The apps run separately and connect to one hub app, [droidcommand-AI](https://github.com/Victorious93/droidcommand-AI).
 
 - **Fleet manifest:** [fleet-manifest.json](https://victorious93.github.io/fleet-manifest/fleet-manifest.json)
-- **Maintainer:** [Don (@Victorious93)](https://github.com/Victorious93)
+- **Maintainer:** [Victorious (@Victorious93)](https://github.com/Victorious93)
 
 > [!NOTE]
 > Most of these projects are in **early development**. Each repo's README says what has and hasn't been tested on real hardware.
