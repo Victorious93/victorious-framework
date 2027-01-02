@@ -33,9 +33,9 @@ Grouped by how each app connects to the hub. Package IDs are shown where the pro
 - **Package id:** `ai.droidcommand.app`
 - **Purpose:** The fleet controller/brain — remote command and orchestration of every app in the fleet.
 
-### <img src="assets/logos/pyraclaw-logo.jpg" alt="Pyra Claw" width="64" valign="middle"> Pyra Claw
+### <img src="assets/logos/pyraclaw-logo.jpg" alt="VictorHub" width="64" valign="middle"> VictorHub
 
-- **Repo:** [Victorious93/pyra-claw](https://github.com/Victorious93/pyra-claw)
+- **Repo:** [Victorious93/VictorHub](https://github.com/Victorious93/VictorHub)
 - **Package id:** *(hub / hardware — not an Android package)*
 - **Purpose:** Raspberry Pi 5 + ESP32 command hub that bridges the phone controller to physical devices.
 
